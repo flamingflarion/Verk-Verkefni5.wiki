@@ -1,6 +1,7 @@
 
 _5.1 Pushbutton (Digital Input) (2%)_
 * Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?
+** Þá er stöðugt ljós í peru
 * Afhverju þarf pinni 2 að vera tengdur við jörð?
 * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 
