@@ -1,9 +1,12 @@
 
 _5.1 Pushbutton (Digital Input) (2%)_
 * Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)?
-** Þá er stöðugt ljós í peru
+#### **Þá er stöðugt ljós í peru**
 * Afhverju þarf pinni 2 að vera tengdur við jörð?
+#### **Það er svo straumurinn getur fært sig**
 * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
+[Video af pushbutton]{}
+[Kóði]{}
 
 _5.2 Potentiometer (Analog Input)(2%)_
 * Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
