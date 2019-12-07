@@ -5,7 +5,7 @@ _5.1 Pushbutton (Digital Input) (2%)_
 * Afhverju þarf pinni 2 að vera tengdur við jörð?
 #### **Það er svo straumurinn getur fært sig**
 * Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
-[Video af pushbutton]{}
+[Video af pushbutton]{https://github.com/flamingflarion/Verk-Verkefni5/blob/master/pushbutton_digital_input_1/pushbutton_digital_input_1.ino}
 [Kóði]{}
 
 _5.2 Potentiometer (Analog Input)(2%)_
